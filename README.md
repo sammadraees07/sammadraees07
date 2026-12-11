@@ -34,7 +34,7 @@ Muhammad Sammad (born 4 April 2004), known professionally as Sammad Raees, is a 
 My Google Business Profile holds a 5.0 rating, and Qurencia Academy, one of my clients, gave my SEO and marketing work a 5 star Google review.
 
 ## Contact
-- Website: https://samadraees.lovable.app/
-- Biography: https://sammad-raees.netlify.app/biodata
+- Website: https://sammadraees.web.app/
+- Biography: https://sammadraees.web.app/biodata
 - Book a free consultation: https://calendly.com/sammadraees07/free-seo-consultation
 - WhatsApp: +92 305 2625249
